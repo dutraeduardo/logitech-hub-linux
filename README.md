@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dutraeduardo89/logitech-hub-linux/releases/latest">Latest Release (<code>v0.8.1</code>)</a> •
+  <a href="https://github.com/dutraeduardo/logitech-hub-linux/releases/latest">Latest Release (<code>v0.8.1</code>)</a> •
   <a href="#screenshots">Screenshots</a> •
   <a href="#hardware-support-matrix">Supported Hardware</a> •
   <a href="#quick-start--installation">Installation</a> •
@@ -120,7 +120,7 @@ See [SECURITY.md](./SECURITY.md) for the full security policy and vulnerability 
 
 ### Option 1: Debian / Ubuntu `.deb` Package (Recommended)
 
-Download the latest `.deb` package and `SHA256SUMS.txt` from [GitHub Releases](https://github.com/dutraeduardo89/logitech-hub-linux/releases/latest):
+Download the latest `.deb` package and `SHA256SUMS.txt` from [GitHub Releases](https://github.com/dutraeduardo/logitech-hub-linux/releases/latest):
 
 ```bash
 sha256sum -c SHA256SUMS.txt --ignore-missing
@@ -143,7 +143,7 @@ sudo apt install libhidapi-dev libudev-dev ratbagd wireplumber
 #### 2. Clone & Install
 
 ```bash
-git clone https://github.com/dutraeduardo89/logitech-hub-linux.git
+git clone https://github.com/dutraeduardo/logitech-hub-linux.git
 cd logitech-hub-linux
 ./scripts/install.sh
 ```
